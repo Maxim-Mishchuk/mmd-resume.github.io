@@ -15,6 +15,10 @@ aside {
     background-color: #eebebe;
 }
 
+aside ul {
+    padding: 0;
+}
+
 section, header {
     padding: 1em 2em;
 }
@@ -49,28 +53,36 @@ main h3 {
     color: white;
 }
 
-#projects ol {
-    max-width: 45%;
+#projects h3 {
+    margin-top: 10px;
+    width: 80%;
 }
 
-#projects li {
-    position: relative;
-}
-
-#projects span {
+.right-header-addition {
+    color: black;
+    font-size: 0.7em;
     float: right;
 }
 
-#projects span::before {
+.right-header-addition::before {
     content: '[ ';
 }
 
-#projects span::after {
+.right-header-addition::after {
     content: ' ]';
+}
+
+#projects p {
+    text-align: justify;
+    max-width: 80%;
 }
 
 .education p {
     font-size: 12px;
+}
+
+.education h4 {
+    width: 40%;
 }
 
 #contacts div {
@@ -81,10 +93,44 @@ main h3 {
     margin-bottom: 0;
 }
 
-#contacts span {
-    font-weight: bold;
+#contacts a {
+    color: black;
 }
 
-#contacts span::after {
-    content: ': ';
+.education p {
+    margin-bottom: 10px;
+}
+
+h4 a {
+    color: black;
+}
+
+/* --- Skills cards / badges --- */
+.skills {
+    padding: 0.5em 1.5em;
+}
+
+.skills-grid {
+    margin-top: 0.5em;
+}
+
+.skill-card {
+    /* Solid color (a bit darker than the aside) for reliable PDF rendering */
+    background: #fbd2d2;
+    margin-top: 5px;
+    padding: 0.7em 0.9em;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    border: 1px solid rgba(210,93,93,0.06);
+}
+
+.skill-card h3 {
+    margin: 0 0 0.5em 0;
+    font-size: 0.95em;
+}
+
+.skill-list {
+    font-size: 0.90em;
+    padding: 0;
+    margin: 0;
 }
